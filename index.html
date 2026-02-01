@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Be My Valentine?</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:,">
+
+  </head>
+  <body>
+    <div class="overlay"></div>
+
+    <div id="startOverlay" class="start-overlay">
+  <div class="start-content">
+    <p>✨ Click anywhere to begin ✨</p>
+  </div>
+</div>
+
+    <main class="card">
+      <p class="quote">I'm just a girl, standing in front of a boy, asking him to love her and be her Valentine. ❤️🌹</p>
+      <div class="buttons">
+        <button id="yesBtn" class="btn primary">Yes!</button>
+        <button id="noBtn" class="btn">No</button>
+      </div>
+    </main>
+
+    <div id="roseRain" class="rose-rain" aria-hidden="true"></div>
+
+
+    <audio id="bgMusic" preload="auto" loop>
+        <source src="Notting_Hill.mp3" type="audio/mpeg">
+      </audio>  
+
+    <script src="script.js"></script>
+  </body>
+</html>
